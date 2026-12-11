@@ -5,6 +5,3 @@
 [submodule "GlycoIUPAC"]
 	path = GlycoIUPAC
 	url = https://github.com/AlvaroMSMartins/GlycoIUPAC
-[submodule "glydb"]
-	path = glydb
-	url = https://github.com/glycoverse/glydb
