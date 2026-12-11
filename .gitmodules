@@ -1,5 +1,10 @@
 [submodule ".registry"]
 	path = .registry
-	url = https://github.com/r-universe-org/cran-to-git
-	shallow = true
+	url = https://github.com/alvaromsmartins/alvaromsmartins.r-universe.dev
 	branch = HEAD
+[submodule "GlycoIUPAC"]
+	path = GlycoIUPAC
+	url = https://github.com/AlvaroMSMartins/GlycoIUPAC
+[submodule "glydb"]
+	path = glydb
+	url = https://github.com/glycoverse/glydb
